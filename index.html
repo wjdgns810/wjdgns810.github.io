@@ -12,7 +12,8 @@
     --orange:#ff7a1a; --orange-2:#ee5212; --yellow:#ffd60a;
     --soft:#f6f9ff; --ink:#171e2c; --gray:#6e788a; --gray-l:#97a0b0; --line:#e6ecf6;
   }
-  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;}  /* 심의용 인쇄에서도 배경색 유지 */
   html,body{margin:0; padding:0;}
   body{
     font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
