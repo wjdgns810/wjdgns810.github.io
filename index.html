@@ -141,6 +141,29 @@
                   font-weight:900; padding:8px 18px; border-radius:16px;}
   .done{display:none; background:#eaf7ee; color:#1c6b34; border-radius:10px; padding:12px;
         font-size:10px; margin-top:14px; line-height:1.5;}
+
+  /* ── 심의용 인쇄(PDF) ─────────────────── */
+  @media print{
+    body{background:#fff; padding-bottom:0;}
+    .wrap{max-width:none; box-shadow:none;}
+    .hd{position:static;}
+    .hero{background:#fff;}
+    .band{background:#faf7e8;}
+    .band-inner{background:#fff;}
+    .apply{background:#fff !important; color:var(--ink) !important;}
+    .apply h2{color:var(--navy);}
+    .apply .sub,.apply .foot{color:var(--gray);}
+    .field label{color:#4a566c;}
+    .field input,.field select{border:1px solid #cfd8e6; color:var(--ink);}
+    .consent{background:#f4f7fc; border:1px solid #cfd8e6;}
+    .consent .t{color:var(--navy);}
+    .consent li{color:#4a566c;}
+    .consent label{color:var(--ink);}
+    .apply .btn-orange{background:#ee5212 !important; color:#fff !important; box-shadow:none;}
+    .fixed-bar{position:static; background:#fff; border-top:1px solid #cfd8e6; max-width:none;}
+    .fixed-bar .txt{color:var(--navy);}
+    .fixed-bar a.go{background:#ffd60a; color:var(--navy);}
+  }
 </style>
 </head>
 <body>
