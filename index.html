@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>보험살림 STORE · 우리 집 보험 점검몰</title>
-<meta name="description" content="목돈 드는 중대질병, 지금 내 보험만으로 괜찮을까요? 암·뇌·심장 3대질병, 실손 외 특약, 갱신·비갱신까지 10초 무료 점검.">
+<meta name="description" content="목돈 드는 중대질병, 지금 내 보험만으로 괜찮을까요? 암·뇌·심장 3대질병, 실손 외 특약, 갱신·비갱신까지 무료 점검.">
 <style>
   :root{
     --navy:#0f1b33; --navy-2:#172b4a; --blue:#1b64f2; --blue-l:#eaf2ff;
@@ -41,7 +41,6 @@
 
   /* ── 히어로 ───────────────────────────── */
   .hero{padding:10px 18px 22px; background:linear-gradient(180deg,#ffffff 0%,#ecf4ff 100%);}
-  .review-no{font-size:7.5px; color:#929cae; margin:0 0 10px;}
   .badge{display:inline-block; padding:5px 13px; border-radius:12px; background:#fff;
          border:1px solid #cedcf4; color:var(--navy); font-size:10.5px; font-weight:800;}
   .hero h1{margin:14px 0 0; font-size:24px; line-height:1.28; font-weight:900;
@@ -120,6 +119,7 @@
   .consent .t{font-size:9.2px; font-weight:800; color:#fff; margin:0 0 6px;}
   .consent ul{list-style:none; margin:0 0 8px; padding:0;}
   .consent li{font-size:8.4px; color:#bac8dc; line-height:1.55;}
+  .consent .refuse{font-size:8px; line-height:1.5; color:#bac8dc; margin:0 0 8px;}
   .consent label{display:flex; align-items:center; gap:7px; font-size:8.8px; color:#e2eaf6; font-weight:600;}
   .consent input[type=checkbox]{width:13px; height:13px; accent-color:var(--blue); margin:0;}
   .apply .btn-orange{margin-top:14px; font-size:14.5px; width:100%;}
@@ -166,6 +166,7 @@
     .consent{background:#f4f7fc; border:1px solid #cfd8e6;}
     .consent .t{color:var(--navy);}
     .consent li{color:#4a566c;}
+    .consent .refuse{color:#4a566c;}
     .consent label{color:var(--ink);}
     .apply .btn-orange{background:#ee5212 !important; color:#fff !important; box-shadow:none;}
     .fixed-bar{position:static; background:#fff; border-top:1px solid #cfd8e6; max-width:none;}
@@ -210,14 +211,12 @@
 
   <!-- ② 히어로 -->
   <section class="hero">
-    <!-- 심의필 번호는 심의 완료 후 이 자리에 기재합니다. -->
-    <p class="review-no">손해보험협회 심의필 제00000호 (0000.00.00~0000.00.00)</p>
     <span class="badge">목돈 드는 중대질병</span>
     <h1>지금 내 보험만으로<br><em>괜찮을까요?</em></h1>
     <img class="hero-char" src="assets/organs.png" alt="3D 심장·폐·뇌 캐릭터">
     <p class="hero-sub">암 · 뇌 · 심장 진단비부터 수술비 특약까지,<br>가입한 보험으로 어디까지 되는지 확인해 보세요.</p>
     <a class="btn btn-orange" href="#apply">내 보험 점검 점수 확인하기 ›</a>
-    <p class="hero-note">이름 · 연락처만 남기면 10초</p>
+    <p class="hero-note">이름 · 연락처만 남기면 됩니다</p>
     <a class="btn-kakao" data-kakao href="https://pf.kakao.com/_rYiDX/chat" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2c-5.5 0-10 3.6-10 8 0 2.8 1.8 5.2 4.6 6.8l-1.1 4c-.1.4.3.7.7.5l4.7-3.1c.4 0 .7.1 1.1.1 5.5 0 10-3.6 10-8s-4.5-8.3-10-8.3Z"/></svg>
       카카오톡 1:1 상담하기
@@ -277,7 +276,7 @@
     <h2>점검은 이렇게 진행됩니다</h2>
     <div class="step">
       <span class="num">01</span>
-      <div><h4>이름 · 연락처 · 거주지역 남기기</h4><p>10초면 충분합니다.</p></div>
+      <div><h4>이름 · 연락처 · 거주지역 남기기</h4><p>간단히 입력하시면 됩니다.</p></div>
     </div>
     <div class="step">
       <span class="num">02</span>
@@ -343,6 +342,7 @@
           <li>· 수집 목적 : 무료 보험 점검 상담</li>
           <li>· 보유 기간 : 상담 종료 후 1년</li>
         </ul>
+        <p class="refuse">※ 귀하는 개인정보 제공에 대한 동의를 거부할 권리가 있습니다. 단 동의를 하시더라도 상담을 통해 동의를 철회할 수 있습니다.</p>
         <label><input type="checkbox" id="agree" name="entry.1783631432"
           value="상담 안내 및 연락 목적에 한해 1년간 보유 후 파기합니다. [동의합니다]" required> 위 내용을 확인했으며 동의합니다</label>
       </div>
@@ -369,8 +369,8 @@
     <p class="legal">
       지에이코리아 보험대리점 · 협회 등록번호 2009098136<br>
       보험설계사 김미정 · 협회 등록번호 20130384030020<br>
-      손해보험협회 심의필 제00000호 (0000.00.00~0000.00.00)<br>
-      본 광고는 손해보험협회 광고심의기준을 준수하였으며, 유효기간은 심의일로부터 1년입니다.
+      준법감시-&nbsp;&nbsp;&nbsp;(2026.00.00~2027.00.00)<br>
+      본 광고는 광고심의기준을 준수하였으며, 유효기간은 심의일로부터 1년입니다.
     </p>
     <div class="must">
       <span class="tag">필수 확인</span>
